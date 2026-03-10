@@ -1,0 +1,18 @@
+{
+  "name": "flight-monitor",
+  "version": "1.0.0",
+  "description": "🛫 自动监控低价机票，每 2 小时检查价格变化，发现优惠立即通知",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["flight", "monitor", "cheap-tickets", "travel"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^21.0.0",
+    "nodemailer": "^6.9.0",
+    "dotenv": "^16.3.0"
+  }
+}
